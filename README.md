@@ -19,7 +19,7 @@ macOS 硬件适配 · 灯光与设备状态 · 实机测试
 <a href="https://github.com/Mochen-wu/G614JVR_G614JVR--Hackintosh">GitHub 仓库</a> · <a href="https://mochen-wu.github.io/G614JVR_G614JVR--Hackintosh/">项目网站</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mochen-wu/AuraPilot-macOS"><img src="https://mochen-wu.github.io/AuraPilot-macOS/images/screen-5.png" alt="AuraPilot 灯效预设界面" width="100%"></a>
+<a href="https://github.com/Mochen-wu/AuraPilot-macOS"><img src="https://raw.githubusercontent.com/Mochen-wu/AuraPilot-macOS/main/docs/images/%E9%A2%84%E8%A7%889.png" alt="AuraPilot 灯效预设界面" width="100%"></a>
 <h3>AuraPilot · 极光领航</h3>
 <p>macOS 键盘背光、氛围灯、灯效和设备状态工具，主要在 G614JVR 实机上验证。</p>
 <a href="https://github.com/Mochen-wu/AuraPilot-macOS">GitHub 仓库</a> · <a href="https://mochen-wu.github.io/AuraPilot-macOS/">项目网站</a>
